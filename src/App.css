@@ -1,0 +1,92 @@
+body {
+  margin: 0;
+  font-family: Arial;
+ background:linear-gradient(135deg,#667eea,#764ba2);
+ /* background: linear-gradient(135deg,#232526,#414345); */
+ /* background: linear-gradient(135deg,#00c6ff,#0072ff); */
+ /* background: linear-gradient(135deg,#11998e,#38ef7d); */
+ min-height: 100vh;
+} 
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  /* border-bottom: 1px solid rgb(196, 12, 12); */
+  background:rgba(255,255,255,0.15);
+  backdrop-filter:blur(10px);
+  color:white;
+} 
+
+
+.nav-links a {
+  margin:0 15px;
+  text-decoration: none;
+  color:white;
+  font-weight: 500;
+  
+}
+.nav-links a:hover{
+  color:#ffd700;
+}
+
+.logo{
+  font-weight: bold;
+  font-size: 20px;
+  color: white;
+}
+
+.btn {
+  padding: 8px 18px;
+  margin-left: 10px;
+  border-radius: 6px;
+  border:none;
+  cursor: pointer;
+
+}
+
+.signup{
+  background-color: white;
+  color: #333;
+}
+
+.signup {
+  background:#ff7a18;
+  color: white;
+
+  
+}
+
+.signup:hover{
+  background:#ff5200;
+}
+
+
+.page {
+  text-align: center;
+   margin-top: 120px;
+   color: white;
+   direction:column;
+
+}
+.page h1{
+  font-size: 40px;
+
+}
+.page p{
+  font-size: 20px;
+  opacity: 0.9;
+
+}
+
+input {
+  display: block;
+  margin: 10px auto;
+  padding: 10px;
+}
+
+.login:hover{
+  background-color: yellow;
+}
+
